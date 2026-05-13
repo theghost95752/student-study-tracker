@@ -1,7 +1,53 @@
 .App {
   text-align: center;
+  background-color: beige ;
 }
-
+.sss {
+  background-color: black;
+  color: aqua;
+  font-family: 'Times New Roman', Times, serif;
+}
+.addBtn {
+  background-color: green;
+  color: #282c34;
+  width: 100px;
+  height: 30px;
+  font-size: 15px;
+}
+.toggleBtn {
+  background-color: blue;
+  color: #282c34;
+  width: 100px;
+  height: 30px;
+  font-size: 15px;
+}
+.deleteBtn {
+  background-color: red;
+  color: #282c34;
+  width: 100px;
+  height: 30px;
+  font-size: 15px;
+}
+.nameInput{
+  background-color: aqua;
+  color: darkgreen;
+  width: 150px;
+  height: 25px;
+  font-size: 15px;
+}
+.hoursInput{
+  background-color: aqua;
+  color: darkgreen;
+  width: 150px;
+  height: 25px;
+  font-size: 15px;
+}
+.mySubject {
+  text-decoration: underline;
+}
+.form {
+  text-decoration: underline;
+}
 .App-logo {
   height: 40vmin;
   pointer-events: none;
